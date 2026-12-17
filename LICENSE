@@ -1,0 +1,54 @@
+저작권 © 2026 Jihyun Kim (김지현). 모든 권리 보유.
+
+말랑PDF 독점 라이선스
+================================================================
+
+말랑PDF 프로그램(코드와 실행 파일), 마스코트, 아이콘, 화면 디자인,
+소개 페이지(HTML·CSS), 문구와 문서의 저작권은 Jihyun Kim(김지현)에게 있습니다.
+
+[허용하는 이용]
+- 프로그램을 내려받아 개인 용도로 사용하는 것.
+
+[사전 서면 동의 없이 금지하는 이용]
+- 복제, 복사, 재배포, 재업로드, 미러링, 판매, 대여.
+- 수정, 번역, 2차적 저작물 작성, 역컴파일, 리버스 엔지니어링.
+- 마스코트, 디자인, 로고, 아이콘, 문구의 복제 또는 재사용.
+- 상업적 이용 및 저작권 표시의 제거 또는 변경.
+
+[제3자 구성요소 예외]
+동봉된 제3자 구성요소에는 THIRD_PARTY_NOTICES.md에 명시된 각자의
+라이선스가 적용됩니다. 독점 라이선스의 제한은 해당 라이선스가 부여한
+권리에 적용되지 않습니다. 특히 LGPL 구성요소의 사용, 수정, 교체,
+재배포 및 이러한 수정 사항을 디버깅하기 위한 리버스 엔지니어링은
+해당 제3자 라이선스에 따라 허용됩니다.
+
+프로그램과 콘텐츠는 있는 그대로(as is) 제공됩니다. 저작권자는
+명시적·묵시적 보증을 제공하지 않으며 사용으로 인한 손해에 책임지지 않습니다.
+
+문의 및 이용 허락 요청은 GitHub @SaintEvilKim으로 보내 주세요.
+
+================================================================
+Copyright © 2026 Jihyun Kim. All rights reserved.
+
+The Mallang PDF program (code and executable), mascot, icons, UI design,
+landing page, copy and documentation are the property of Jihyun Kim.
+
+Permitted use
+- Downloading and using the program for personal use.
+
+Prohibited without prior written permission
+- Copying, redistribution, re-uploading, mirroring, selling and rental.
+- Modification, translation, derivative works, decompilation and reverse engineering.
+- Reproduction or reuse of the mascot, design, logo, icons or copy.
+- Commercial use and removal or alteration of copyright notices.
+
+Third-party components
+Bundled third-party components are governed by their respective licenses listed
+in THIRD_PARTY_NOTICES.md. This proprietary license does not restrict rights
+granted under those licenses, including using, modifying, replacing and
+redistributing LGPL components and reverse engineering to debug those modifications.
+
+Provided as is, without express or implied warranty. The copyright holder
+disclaims liability for damages arising from use.
+
+Contact for permission and licensing at GitHub @SaintEvilKim.

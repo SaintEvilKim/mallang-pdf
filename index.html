@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>말랑PDF · 아이폰 사진부터 PDF 하나로</title>
+  <meta name="description" content="아이폰 HEIC부터 스캔 사진까지, 여러 장을 PDF 하나로 묶는 무료 윈도우 앱">
+  <meta property="og:title" content="말랑PDF">
+  <meta property="og:description" content="아이폰 사진 그대로 쏙, 흩어진 사진은 PDF 한 파일로">
+  <meta property="og:image" content="mascot.png">
+  <link rel="icon" href="mascot.png">
+  <style>
+    :root { color-scheme: light; --ink: #302740; --muted: #614e6d; --accent: #613c8f; --line: #eadff1; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 16px/1.75 "Malgun Gothic", system-ui, sans-serif; color: var(--ink); background: #fff9fc; }
+    a { color: var(--accent); }
+    a:focus-visible { outline: 3px solid #ab68be; outline-offset: 5px; }
+    .wrap { width: min(960px, calc(100% - 40px)); margin: 0 auto; }
+    .hero { text-align: center; padding: 64px 0 36px; background: radial-gradient(ellipse at top, #efebff, transparent 74%); }
+    .mascot { width: 140px; height: 140px; object-fit: contain; }
+    h1, h2, h3 { line-height: 1.25; margin: 0 0 12px; }
+    h1 { font-size: clamp(3rem, 9vw, 5rem); letter-spacing: -.08em; }
+    .tagline { font-weight: 700; font-size: clamp(1.1rem, 4vw, 1.6rem); margin: 14px 0 4px; }
+    .meta { color: var(--muted); margin: 4px 0 18px; }
+    .button { display: inline-block; padding: 12px 26px; border-radius: 14px; font-weight: 700; background: var(--accent); color: white; text-decoration: none; }
+    .button:hover { background: #4e2d78; }
+    figure { margin: 4px auto 54px; text-align: center; }
+    .app { display: block; width: min(100%, 545px); height: auto; margin: auto; border-radius: 18px; border: 1px solid var(--line); box-shadow: 0 16px 38px #4f327d22; }
+    section { margin: 44px 0; }
+    .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .features article { padding: 20px; background: #fff; border: 1px solid var(--line); border-radius: 16px; }
+    .features article:nth-child(2) { background: #f3f0ff; }
+    .features article:nth-child(3) { background: #eff9f4; }
+    article p { margin: 0; }
+    ol { padding-left: 1.6em; }
+    .callout { background: #fff0f5; border-radius: 16px; padding: 20px 24px; }
+    .callout p { margin: 0; }
+    blockquote { margin: 18px 0 0; padding-left: 14px; border-left: 4px solid #d7aee6; font-weight: 700; }
+    footer { padding: 32px 0 24px; border-top: 1px solid var(--line); }
+    @media (max-width: 670px) { .features { grid-template-columns: 1fr; } .hero { padding-top: 36px; } }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <img class="mascot" src="mascot.png" alt="웃는 서류 마스코트" width="140" height="140">
+      <h1>말랑PDF</h1>
+      <p class="tagline">아이폰 사진 그대로 쏙, 흩어진 사진은 PDF 한 파일로</p>
+      <p class="meta">설치 필요 없음 · 완전 무료 · Windows 10/11</p>
+      <a class="button" href="https://github.com/SaintEvilKim/mallang-pdf/releases/latest/download/mallang-pdf.zip">말랑PDF 다운로드</a>
+      <p class="meta">ZIP 약 33.8 MB</p>
+    </div>
+  </header>
+  <main class="wrap">
+    <figure><img class="app" src="app.png" alt="사진을 추가한 말랑PDF 앱 화면"></figure>
+    <section>
+      <h2>이게 뭐예요?</h2>
+      <p>아이폰 HEIC부터 스캔한 JPG까지, 사진 한 장에 한 쪽씩 PDF 하나로 묶어 줘요.</p>
+      <div class="features">
+        <article><h3>끌어다 놓으면 순서대로</h3><p>파일 이름을 1, 2, 10 순으로 정렬해요. 미리보기를 보며 순서를 바꾸거나 뺄 수 있어요.</p></article>
+        <article><h3>원본 크기 또는 A4</h3><p>사진 방향을 따라 A4 가로·세로를 고르고, 비율을 유지해 가운데에 놓아요.</p></article>
+        <article><h3>사진의 색과 방향을 살려서</h3><p>아이폰 색 프로필과 사진의 회전 정보를 반영해요. 투명 PNG는 흰 배경에 놓아요.</p></article>
+      </div>
+      <p>JPG, JPEG, PNG, BMP, GIF(첫 장면), TIF·TIFF(첫 쪽), WebP, HEIC·HEIF를 읽어요.</p>
+    </section>
+    <section>
+      <h2>쓰는 법</h2>
+      <ol>
+        <li>압축을 풀고 <strong>말랑PDF</strong> 폴더 안의 <strong>말랑PDF.exe</strong>를 실행해요.</li>
+        <li>사진을 끌어다 놓거나 <strong>＋ 사진 넣기</strong>를 눌러요.</li>
+        <li>쪽 크기를 고르고 <strong>PDF 만들기 ♥</strong>를 눌러 저장해요.</li>
+      </ol>
+    </section>
+    <section class="callout">
+      <h2>다운로드할 때 참고하세요</h2>
+      <p>서명 없는 개인 프로그램이라 <strong>Windows의 PC 보호</strong>가 뜰 수 있어요. <strong>추가 정보 → 실행</strong>을 눌러 주세요. 변환은 내 컴퓨터에서 진행되고 인터넷 연결, 데이터 수집, 광고가 없어요.</p>
+    </section>
+    <section>
+      <h2>왜 만들었나요?</h2>
+      <p>아이폰으로 찍은 서류나 영수증을 보낼 때, 사진 여러 장을 PDF 하나로 제출해야 하는 경우가 있어요. HEIC 사진을 따로 바꾸는 수고 없이 한 번에 넣고 보이는 순서대로 묶으려고 만들었어요.</p>
+      <blockquote>🔧 기계쟁이의 AI 성장기</blockquote>
+    </section>
+    <section>
+      <h2>만든 방식</h2>
+      <p>Python, img2pdf, Pillow와 HEIC 읽기 전용 라이브러리 pi-heif를 썼어요. 화면은 CustomTkinter, 배포 폴더는 PyInstaller로 만들었어요.</p>
+    </section>
+    <footer>
+      <h2>저작권 · 라이선스</h2>
+      <p>© 2026 Jihyun Kim (김지현). 모든 권리 보유. 개인 사용이 가능합니다. 동봉된 제3자 구성요소에는 각자의 라이선스가 적용됩니다.</p>
+      <p><a href="LICENSE">말랑PDF 라이선스</a> · <a href="THIRD_PARTY_NOTICES.md">제3자 고지</a> · <a href="https://github.com/SaintEvilKim">문의 @SaintEvilKim</a></p>
+    </footer>
+  </main>
+</body>
+</html>
