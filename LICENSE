@@ -7,13 +7,14 @@
 소개 페이지(HTML·CSS), 문구와 문서의 저작권은 Jihyun Kim(김지현)에게 있습니다.
 
 [허용하는 이용]
-- 프로그램을 내려받아 개인 용도로 사용하는 것.
+- 프로그램을 내려받아 개인 용도나 회사 업무에 무료로 사용하는 것.
 
 [사전 서면 동의 없이 금지하는 이용]
 - 복제, 복사, 재배포, 재업로드, 미러링, 판매, 대여.
 - 수정, 번역, 2차적 저작물 작성, 역컴파일, 리버스 엔지니어링.
 - 마스코트, 디자인, 로고, 아이콘, 문구의 복제 또는 재사용.
-- 상업적 이용 및 저작권 표시의 제거 또는 변경.
+- 프로그램 자체를 판매하거나, 유료 상품이나 서비스에 넣어 제공하는 것.
+- 저작권 표시의 제거 또는 변경.
 
 [제3자 구성요소 예외]
 동봉된 제3자 구성요소에는 THIRD_PARTY_NOTICES.md에 명시된 각자의
@@ -34,13 +35,14 @@ The Mallang PDF program (code and executable), mascot, icons, UI design,
 landing page, copy and documentation are the property of Jihyun Kim.
 
 Permitted use
-- Downloading and using the program for personal use.
+- Downloading the program and using it free of charge, for personal use or for work at a company.
 
 Prohibited without prior written permission
 - Copying, redistribution, re-uploading, mirroring, selling and rental.
 - Modification, translation, derivative works, decompilation and reverse engineering.
 - Reproduction or reuse of the mascot, design, logo, icons or copy.
-- Commercial use and removal or alteration of copyright notices.
+- Selling the program itself or including it in a paid product or service.
+- Removal or alteration of copyright notices.
 
 Third-party components
 Bundled third-party components are governed by their respective licenses listed
