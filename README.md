@@ -8,11 +8,13 @@
 
 설치 필요 없음 · 완전 무료 · Windows 10/11
 
-**내려받기를 잠시 멈췄습니다.** 2026년 12월 31일 바이러스토탈 검사에서 결과를 낸 백신 61개 중 3개(Microsoft, Cylance, APEX)가 말랑PDF 실행 파일을 악성으로 표시했습니다. 잘못 잡은 것인지 확인하고 있습니다.<br>
-이미 받으셨다면 확인이 끝날 때까지 실행하지 말아 주세요. v1.0.0과 v1.0.1 모두 해당합니다. 결과는 이곳에 적겠습니다. [검사 결과](https://www.virustotal.com/gui/file/689e4355f3bbfb075af9680bd6511bc1b9ddf9411e419c714f0b56d12f322c4e)
+**[⬇️ 말랑PDF 다운로드](https://github.com/SaintEvilKim/mallang-pdf/releases/latest/download/mallang-pdf.zip)**
 
-**Downloads are paused.** On December 31, 2026, 3 of the 61 antivirus engines that returned a result on VirusTotal (Microsoft, Cylance, APEX) flagged the Mallang PDF executable as malicious. We are checking whether this is a false positive.<br>
-If you already downloaded v1.0.0 or v1.0.1, please don't run it until we post the result here. [Scan result](https://www.virustotal.com/gui/file/689e4355f3bbfb075af9680bd6511bc1b9ddf9411e419c714f0b56d12f322c4e)
+**백신 확인 중입니다.** 2026년 12월 31일 바이러스토탈 검사에서 결과를 낸 백신 61개 중 3개(Microsoft, Cylance, APEX)가 말랑PDF 실행 파일을 악성으로 표시했습니다.<br>
+잘못 잡은 것인지 확인하고 있으니, 검사 결과를 보고 받을지 정해 주세요. 결과가 나오면 이곳에 적고, 필요하면 고친 버전으로 바꾸겠습니다. [검사 결과](https://www.virustotal.com/gui/file/689e4355f3bbfb075af9680bd6511bc1b9ddf9411e419c714f0b56d12f322c4e)
+
+**Antivirus check in progress.** On December 31, 2026, 3 of the 61 antivirus engines that returned a result on VirusTotal (Microsoft, Cylance, APEX) flagged the Mallang PDF executable as malicious.<br>
+We are checking whether this is a false positive. Please look at the scan result before deciding to download. We will post the outcome here and replace the file if needed. [Scan result](https://www.virustotal.com/gui/file/689e4355f3bbfb075af9680bd6511bc1b9ddf9411e419c714f0b56d12f322c4e)
 
 <img src="app.png" width="450" alt="사진을 추가한 말랑PDF 화면" />
 
